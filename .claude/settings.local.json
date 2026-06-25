@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Start-Process \"C:\\\\Users\\\\Vitor\\\\Documents\\\\wordcleaner\\\\dist\\\\CleanPC Pro.exe\")"
+    ]
+  }
+}
