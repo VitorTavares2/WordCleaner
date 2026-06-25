@@ -1,0 +1,42 @@
+{
+    "Arquivos Zipados": [
+        ".zip",
+        ".rar",
+        ".7z",
+        ".tar",
+        ".gz"
+    ],
+    "Documentos": [
+        ".pdf",
+        ".docx",
+        ".doc",
+        ".xml",
+        ".txt",
+        ".xlsx",
+        ".pptx",
+        ".html",
+        ".odt",
+        ".c",
+        ".in",
+        ".sol"
+    ],
+    "Imagens": [
+        ".jpg",
+        ".jpeg",
+        ".png",
+        ".gif",
+        ".svg",
+        ".avif"
+    ],
+    "Vídeos e Áudios": [
+        ".mp4",
+        ".mkv",
+        ".avi",
+        ".mp3",
+        ".wav"
+    ],
+    "Instaladores": [
+        ".exe",
+        ".msi"
+    ]
+}
